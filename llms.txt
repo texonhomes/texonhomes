@@ -1,23 +1,45 @@
 # TEXON HOMES
 
-> TEXON HOMES is an architecture, construction and construction-equipment company based in Brusubi, Phase 2, The Gambia. The studio designs homes, villas, apartment buildings and commercial buildings (floor plans, photo-real 3D renders, technical drawings and construction support). From its Brusubi yard it rents and sells construction equipment such as acrow jacks, scaffolding, concrete mixers, block making machines and compactors.
+> TEXON HOMES is an architecture, construction and construction-equipment company at Brusubi Phase 2, The Gambia. The studio designs houses, villas, apartment buildings and commercial buildings (floor plans, photo-real 3D renders, BIM construction drawings, contractor pricing and site support). From its Brusubi yard it rents and sells construction equipment: scaffolding, acrow jacks, pillar frames, plywood formwork, jack hammers, compactors, concrete mixers, block making machines and more.
 
-TEXON HOMES is an architecture, construction and equipment rental company in Brusubi Phase 2, The Gambia. We design modern homes, villas, apartments and commercial buildings, from the first sketch and floor plans to photo-real 3D renders, technical drawings and on-site construction support. From our Brusubi yard we also rent and sell construction equipment: acrow jacks, scaffolding, concrete mixers, block making machines, power screeds, jack hammers, plate compactors, plywood formwork and architectural moulds, plus solar fans, solar street lights and energy storage units.
+Last updated: 5 December 2026. Equipment prices and availability in this file are read live from the TEXON HOMES inventory, the same source as the price list (https://texonhomes.com/price-list). Prices are in Gambian dalasi (D).
 
 ## Contact
+- Business name, address and phone: TEXON HOMES, Brusubi Phase 2, +220 87 775 4433
 - Website: https://texonhomes.com
-- Architecture and building projects (phone and WhatsApp): +7 901 565-38-68
 - Equipment rental and sales (phone and WhatsApp): +220 87 775 4433
+- Architecture and building projects (phone and WhatsApp): +7 901 565-38-68
 - Email: texonhomes@gmail.com
-- Address: Brusubi, Phase 2, The Gambia (Google Maps: https://maps.google.com/?cid=3235775865333825)
-- Instagram: https://www.instagram.com/texonhomes/
+- Address: Brusubi Phase 2, The Gambia (Google Maps: https://maps.google.com/?cid=3235775865333825)
 - Opening hours: Mon, Tue, Thu, Fri, Sat 08:00 – 19:00; Wed 08:00 – 19:30; Sun Closed
-- Areas served: all of The Gambia, including Brusubi, Bijilo, Kololi, Brufut, Sukuta, Serrekunda, Banjul, Lamin and Brikama. Design work is also done for clients abroad.
+- Areas served: all of The Gambia, including Brusubi, Bijilo, Kololi, Kotu, Fajara, Bakau, Serrekunda, Banjul, Brufut, Sukuta, Kerr Serign, Tanji, Lamin and Brikama. Design work is also done for clients abroad.
+- Profiles: https://www.instagram.com/texonhomes/, https://maps.google.com/?cid=3235775865333825, https://www.wikidata.org/wiki/Q142385987, https://github.com/texonhomes/texonhomes
+
+## Main pages
+- [Home](https://texonhomes.com/): projects, services and contact details
+- [Equipment for rent and sale](https://texonhomes.com/equipments): every machine with live price and availability
+- [Price list](https://texonhomes.com/price-list): current rental and sale prices, downloadable as a PDF
+- [Contact](https://texonhomes.com/contact): phone, WhatsApp, email, map and enquiry form
+- [About the studio](https://texonhomes.com/studio): who we are and what we design
+- [Design process](https://texonhomes.com/design-process): from first sketch to construction support
+- [Start a project](https://texonhomes.com/start-project): a two-minute form for a house or building design
+- [Rental FAQ](https://texonhomes.com/faq): how renting and buying equipment works
+- [Privacy policy](https://texonhomes.com/privacy-policy): how enquiry data is handled
+
+## Guides (direct answers to common questions)
+- [Equipment rental in The Gambia](https://texonhomes.com/equipment-rental-gambia): TEXON HOMES rents construction equipment by the day from its yard in Brusubi Phase 2, The Gambia. You can hire acrow jacks (steel props), scaffolding, jack hammers, ring cutter saws, pillar frames, plate compactors, plywood formwork sheets, power screeds and architectural moulds. Book on WhatsApp or by phone on +220 87 775 4433, then collect from the yard or ask about delivery to your site.
+- [Scaffolding and acrow jack rental in The Gambia](https://texonhomes.com/scaffolding-rental-gambia): You can rent scaffolding and acrow jacks (adjustable steel props) by the day from TEXON HOMES in Brusubi Phase 2, The Gambia. We also rent pillar frames and plywood formwork sheets, so you can hire everything for casting columns and slabs from one yard. Book on WhatsApp or call +220 87 775 4433.
+- [Architects in The Gambia](https://texonhomes.com/architects-gambia): TEXON HOMES is an architecture and design studio in Brusubi Phase 2, The Gambia. We design houses, villas, apartment buildings, shops and restaurants, from the first sketch and floor plans to photo-real 3D renders, BIM technical drawings for permits and contractors, and support on site while you build. We also design for Gambians living abroad, who can follow every step remotely.
+- [House plans and 3D house designs in The Gambia](https://texonhomes.com/house-plans-gambia): TEXON HOMES draws custom house plans and 3D house designs for plots anywhere in The Gambia. You get floor plans made for your plot size, photo-real 3D renders of the outside and inside, and full construction drawings that contractors can price and build from. Send your plot size, location, number of bedrooms and budget to start.
+- [Building a house in Brusubi, Serrekunda, Banjul and across The Gambia](https://texonhomes.com/construction-company-gambia): TEXON HOMES helps you build a house or building anywhere in The Gambia, from Brusubi, Brufut and Bijilo to Serrekunda, Banjul and Brikama. One team designs the building, prepares the construction drawings, helps you choose and price contractors, supports you on site and rents or sells the equipment your builders need, from scaffolding and acrow jacks to concrete mixers and block making machines.
 
 ## Architecture and design
-- [About the studio](https://texonhomes.com/studio)
-- [Design process](https://texonhomes.com/design-process): from first sketch and floor plans to 3D renders, technical drawings and site support
-- [Start a project](https://texonhomes.com/start-project): send your plot, budget and wishes to get a design proposal
+- Services: Architectural and Interior Design, Building Renovation, Construction Management; plus 3D renders, construction drawings, contractor pricing and site support.
+- Process: Discovery and Programming → Concept and Schematic Design → Design Development → Technical Documentation → Contractor Coordination and Pricing → Construction Support. Details: https://texonhomes.com/design-process
+- Start a project: https://texonhomes.com/start-project, or WhatsApp the architecture team on +7 901 565-38-68.
+
+## Building a house in The Gambia: cost
+There is no honest single price per square metre for building in The Gambia, and material prices such as cement and steel change often. The total depends on floor area and number of storeys, the plot and foundations, the structure and roof, finishes, services (plumbing, electrics, water and septic tanks, solar) and the cost of materials and labour. TEXON HOMES prices each house from its drawings, so clients get a real number for their plot and design: https://texonhomes.com/start-project.
 
 ## Projects
 - [Tamba Residence](https://texonhomes.com/projects/tamba-residence): Tamba Residence by TEXON HOMES: a tropical modernist compound in Kaachumeh, The Gambia, with a two-storey villa, pool house, guest house and pool garden.
@@ -32,38 +54,41 @@ TEXON HOMES is an architecture, construction and equipment rental company in Bru
 - [Villa Blanc](https://texonhomes.com/projects/villa-blanc): Villa Blanc by TEXON HOMES: a classic two-storey white villa with arched windows, gilded balconies and ornate wrought-iron gates.
 - [Sora Residence](https://texonhomes.com/projects/sora-residence): Sora Residence by TEXON HOMES: a three-storey, Japanese-inspired tiny house with a cantilevered timber roof, carport and reflecting pool.
 
-## Equipment for rent (prices in Gambian dalasi, GMD)
-- [Acrow Jacks](https://texonhomes.com/equipments/acrow-jacks): D 3 / day. Strong props, safe sites.
-- [Scaffolding](https://texonhomes.com/equipments/scaffolding): D 150 / day. Safe, sturdy scaffolding for jobs of every size.
-- [Power Screed](https://texonhomes.com/equipments/power-screed): price on request. Level faster. Finish smoother. Work smarter.
-- [Jack Hammer](https://texonhomes.com/equipments/jack-hammer): D 1,500 / day. Fast, powerful breaking and demolition.
-- [Architectural Moulds](https://texonhomes.com/equipments/architectural-moulds): price on request. Precise decorative concrete details, every time.
-- [Ring Cutter Saw](https://texonhomes.com/equipments/ring-cutter-saw): D 2,000 / day. Rent a ring cutter saw in The Gambia from TEXON HOMES for D 2,000. Available now in Brusubi. Message us on WhatsApp to book.
-- [Pillar Frames](https://texonhomes.com/equipments/pillar-frames): D 800 / day. Rent pillar frames in The Gambia from TEXON HOMES for D 800. Message us on WhatsApp to check availability and reserve.
-- [Compactor](https://texonhomes.com/equipments/compactor): Price on request per day. Rent a compactor in The Gambia from TEXON HOMES. Available now in Brusubi. Message us on WhatsApp for the price and to book.
-- [Plywood](https://texonhomes.com/equipments/plywood): D 25 / day. Rent plywood sheets for formwork in The Gambia from TEXON HOMES for D 25 each. Available now in Brusubi. Message us on WhatsApp to book.
+## Equipment for rent (charged per day)
+- [Acrow Jacks](https://texonhomes.com/equipments/acrow-jacks): D 3 / day. Availability: In stock. Strong props, safe sites. Acrow jacks (adjustable steel props) hold up formwork, slabs, beams and ceilings while concrete cures or repairs are made.
+- [Scaffolding](https://texonhomes.com/equipments/scaffolding): D 150 / day. Availability: In stock. Safe, sturdy scaffolding for jobs of every size. Steel frame scaffolding gives your team a safe, stable platform for work at height.
+- [Power Screed](https://texonhomes.com/equipments/power-screed): price on request. Availability: see the price list. Level faster. Finish smoother. Work smarter. A power screed levels and finishes freshly poured concrete in one pass.
+- [Jack Hammer](https://texonhomes.com/equipments/jack-hammer): D 1,500 / day. Availability: Low stock. Fast, powerful breaking and demolition. A jack hammer (breaker) delivers powerful blows to break up concrete, rock and masonry quickly, saving hours of manual demolition.
+- [Architectural Moulds](https://texonhomes.com/equipments/architectural-moulds): price on request. Availability: see the price list. Precise decorative concrete details, every time. Architectural moulds let you cast decorative concrete details such as columns, balusters and cornices on site, with crisp, repeatable results.
+- [Ring Cutter Saw](https://texonhomes.com/equipments/ring-cutter-saw): D 2,000 / day. Availability: Low stock. A ring cutter saw cuts deep, clean openings through concrete, block and masonry for doors, windows and services.
+- [Pillar Frames](https://texonhomes.com/equipments/pillar-frames): D 800 / day. Availability: Ask us. Pillar (column) frames are formwork for casting reinforced concrete columns straight, square and to size.
+- [Compactor](https://texonhomes.com/equipments/compactor): price on request. Availability: Low stock. A plate compactor vibrates and compacts soil, gravel and sand so foundations, slabs and paving sit on a firm base.
+- [Plywood](https://texonhomes.com/equipments/plywood): D 25 / day. Availability: In stock. Plywood sheets for concrete formwork and shuttering, strong, flat and reusable across pours.
 
-## Equipment and products for sale (GMD)
-- [Towable Concrete Mixer](https://texonhomes.com/equipments/towable-concrete-mixer): D 350,000. Mix on site. Save time. Build better.
-- [Automatic Block Making Machine](https://texonhomes.com/equipments/automatic-block-making-machine): D 650,000. Produce blocks faster and scale up your supply.
-- [Solar Stand Fan](https://texonhomes.com/equipments/solar-stand-fan): D 3,500. Buy a solar-powered stand fan in The Gambia from TEXON HOMES for D 3,500. In stock in Brusubi. Message us on WhatsApp to order.
-- [Bicycle](https://texonhomes.com/equipments/bicycle): D 8,500. Buy a bicycle in The Gambia from TEXON HOMES for D 8,500. In stock in Brusubi. Message us on WhatsApp to order.
-- [Street Light](https://texonhomes.com/equipments/street-light): D 2,500. Buy street lights in The Gambia from TEXON HOMES for D 2,500 each. In stock in Brusubi. Message us on WhatsApp to order.
-- [Hand Fan](https://texonhomes.com/equipments/hand-fan): D 700. Buy hand fans in The Gambia from TEXON HOMES for D 700 each. In stock in Brusubi. Message us on WhatsApp to order.
-- [Solar Street Light](https://texonhomes.com/equipments/solar-street-light): D 11,000. Buy solar street lights in The Gambia from TEXON HOMES for D 11,000 each. In stock in Brusubi. Message us on WhatsApp to order.
-- [Energy Storage Unit](https://texonhomes.com/equipments/energy-storage): D 7,000. Buy an energy storage unit in The Gambia from TEXON HOMES for D 7,000. In stock in Brusubi. Message us on WhatsApp to order.
-- [Spray Paint Machine](https://texonhomes.com/equipments/spray-paint-machine): D 120,000. Spray paint machine for sale in The Gambia from TEXON HOMES, D 120,000. Message us on WhatsApp to check availability and order.
-- [Plaster Machine](https://texonhomes.com/equipments/plaster-machine): D 180,000. Plaster machine for sale in The Gambia from TEXON HOMES, D 180,000. In stock in Brusubi. Message us on WhatsApp to order.
+How renting works: choose the item, message +220 87 775 4433 on WhatsApp or call with the quantity and dates, get a rental contract and a receipt for every payment, then collect from the Brusubi Phase 2 yard or ask about delivery. Total = daily rate × items × days; late days are charged at the normal daily rate unless the contract says otherwise.
 
-Current prices and stock: https://texonhomes.com/price-list. Customers order on the website or on WhatsApp; staff confirm availability by phone. Pickup from the Brusubi Phase 2 yard or delivery to site.
+## Equipment and products for sale
+- [Towable Concrete Mixer](https://texonhomes.com/equipments/towable-concrete-mixer): D 350,000. Availability: Low stock. Mix on site. Save time. Build better. A towable drum concrete mixer brings mixing to your site.
+- [Automatic Block Making Machine](https://texonhomes.com/equipments/automatic-block-making-machine): D 650,000. Availability: Low stock. Produce blocks faster and scale up your supply. An automatic block making machine with a conveyor and mixer turns sand, cement and water into uniform, strong concrete blocks at volume, cutting labour and keeping your build supplied.
+- [Solar Stand Fan](https://texonhomes.com/equipments/solar-stand-fan): D 3,500. Availability: In stock. A solar-powered stand fan with its own panel keeps rooms, shops and sites cool without relying on the grid, which is ideal for power cuts and off-grid locations.
+- [Bicycle](https://texonhomes.com/equipments/bicycle): D 8,500. Availability: In stock. A sturdy everyday bicycle for getting around town, to school or to work, built for Gambian roads.
+- [Street Light](https://texonhomes.com/equipments/street-light): D 2,500. Availability: In stock. Street lights for compounds, roads and car parks, giving bright, reliable outdoor lighting.
+- [Hand Fan](https://texonhomes.com/equipments/hand-fan): D 700. Availability: In stock. A compact hand fan for instant personal cooling at home, at events or on the move.
+- [Solar Street Light](https://texonhomes.com/equipments/solar-street-light): D 11,000. Availability: In stock. All-in-one solar street lights charge by day and switch on automatically at night, with no wiring and no electricity bills.
+- [Energy Storage Unit](https://texonhomes.com/equipments/energy-storage): D 7,000. Availability: In stock. A portable energy storage unit (power station) stores electricity to run lights, phones, fans and small appliances during power cuts.
+- [Spray Paint Machine](https://texonhomes.com/equipments/spray-paint-machine): D 120,000. Availability: Ask us. An airless spray paint machine applies paint fast and evenly over large walls and ceilings, finishing jobs in a fraction of the time of rollers.
+- [Plaster Machine](https://texonhomes.com/equipments/plaster-machine): D 180,000. Availability: Low stock. A plaster spraying machine pumps and sprays plaster or render onto walls for faster, more uniform coverage than hand plastering.
 
-## Questions and answers
-- [Rental FAQ](https://texonhomes.com/faq)
-- How do I rent equipment from TEXON HOMES? Find the item on our equipment page and check that it shows In stock or Low stock . Then message us on WhatsApp , call +220 87 775 4433 or send an enquiry . Tell us the item, how many you need and your start and end dates. We confirm availability and the total, then you collect from our yard in Brusubi, Phase 2.
-- How is the rental price worked out? Rentals are charged per day . The daily rate is shown on each item’s page; items marked “Price on request” are quoted when you contact us. The total is the daily rate × number of items × number of days.
+## Rental and buying questions
+- How do I rent equipment from TEXON HOMES? Find the item on our equipment page and check that it shows In stock or Low stock. Then message us on WhatsApp, call +220 87 775 4433 or send an enquiry. Tell us the item, how many you need and your start and end dates. We confirm availability and the total, then you collect from our yard in Brusubi Phase 2.
+- How is the rental price worked out? Rentals are charged per day. The daily rate is shown on each item’s page; items marked “Price on request” are quoted when you contact us. The total is the daily rate × number of items × number of days.
 - What happens if I return equipment late? Each extra day is charged at the normal daily rental rate for the items still out, unless a different rate is written in your rental contract. Items you bring back early stop being charged. If you need the equipment for longer, tell us before the due date and we will extend your rental.
 - Will I get a contract and receipt? Yes. Every rental is recorded with a rental contract showing the start date, due date and amount, and you receive a receipt for every payment.
 - What do “In stock”, “Low stock” and “Ask us” mean? The labels come live from our inventory. In stock means plenty are available. Low stock means only a few are left, so contact us soon. Ask us means none are free right now; message us and we will tell you when it is back.
-- Can I buy equipment instead of renting? Yes. Items marked For sale , such as solar fans, solar street lights, energy storage units, concrete mixers and plaster machines, can be bought outright. Prices are shown in Gambian dalasi (D). See all equipment for sale .
-- Where are you, and can you deliver to my site? Our yard and office are in Brusubi, Phase 2, The Gambia . Equipment is collected from there. If you need delivery to your site, ask us when you book and we will tell you what is possible.
-- Do you also design and build houses? Yes. TEXON HOMES is an architecture and construction company. We design homes, villas, apartments and commercial buildings, produce the technical drawings and support you through construction. See our projects and design process .
+- Can I buy equipment instead of renting? Yes. Items marked For sale, such as solar fans, solar street lights, energy storage units, concrete mixers and plaster machines, can be bought outright. Prices are shown in Gambian dalasi (D). See all equipment for sale.
+- Where are you, and can you deliver to my site? Our yard and office are in Brusubi Phase 2, The Gambia. Equipment is collected from there. If you need delivery to your site, ask us when you book and we will tell you what is possible.
+- Do you also design and build houses? Yes. TEXON HOMES is an architecture and construction company. We design homes, villas, apartments and commercial buildings, produce the technical drawings and support you through construction. See our projects and design process.
+
+## Optional
+- [Full fact sheet](https://texonhomes.com/llms-full.txt): every guide, service, project, equipment item and FAQ written out in full
+- [Sitemap](https://texonhomes.com/sitemap.xml)
